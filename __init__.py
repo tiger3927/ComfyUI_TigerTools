@@ -1,0 +1,13 @@
+from .node_api import *
+from .node_wan22_prompt import *
+
+NODE_CLASS_MAPPINGS = {
+    "ASRMETA_AGENT_API_NODE": ASRMETA_AGENT_API_Node,
+    "ASRMETA_WAN22_API_NODE": ASRMETA_WAN22_API_Node,
+}
+NODE_DISPLAY_NAME_MAPPINGS = {
+    "ASRMETA_AGENT_API_NODE": "AsrMeta Agent API Node",
+    "ASRMETA_WAN22_API_NODE": "AsrMeta Wan22 API Node",
+}
+
+__all__ = ['NODE_CLASS_MAPPINGS', 'NODE_DISPLAY_NAME_MAPPINGS']
